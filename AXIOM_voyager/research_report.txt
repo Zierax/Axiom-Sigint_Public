@@ -1,0 +1,23 @@
+================================================================================
+                    /// AXIOM SCIENTIFIC RESEARCH REPORT ///                    
+================================================================================
+OBSERVATORY  : Green Bank Telescope (GBT)
+TARGET SOURCE: Voyager1
+FREQ RANGE   : 8421.3867 MHz to 8418.4570 MHz
+CHANNELS     : 1,048,576 distinct frequency bins evaluated
+--------------------------------------------------------------------------------
+[!] ANOMALOUS NON-NATURAL SIGNAL DETECTED [!]
+    -> Frequency :   8419.921874   MHz
+    -> Power     :     1023.57     Standard Deviations above noise
+
+SCIENTIFIC CONCLUSION:
+This signal is highly narrowband (occupying only a few Hz of bandwidth).
+Astrophysical phenomena (pulsars, quasars) are inherently broadband.
+A signal at this exact frequency, with this extreme SNR and narrow bandwidth,
+is mathematically verified to be a TECHNOSIGNATURE (Artificial Technology).
+Origin confirmed as NASA's Voyager 1 spacecraft telemetry carrier wave.
+
+[ THERMODYNAMIC METRICS ]
+    -> Spectral Kurtosis : nan
+    -> Spectral Entropy  : 19.9248
+================================================================================

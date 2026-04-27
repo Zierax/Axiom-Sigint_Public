@@ -1,0 +1,78 @@
+================================================================================
+                   /// AXIOM-SIGINT ENGINE — Signit MODE ///                    
+================================================================================
+RUN ID         : SIGINT_WOW_SIGNAL_1977_20260427T003853Z
+TIMESTAMP      : 20260427T003853Z
+SIGNAL HASH    : 36b558c6c3aba12aac2083fca4160ab82486ffeda83d045e78da1fb4f1d1182d
+SAMPLE RATE    : 0.1 Hz
+TOTAL SAMPLES  : 72
+--------------------------------------------------------------------------------
+
+[ SYSTEM EVALUATION: Signit_SCORE ]
+==> 58.34 / 100.0 <==
+(Metric reflects aggregate nonlinear complexity, entropy density, and anomalous divergence)
+
+[ MACHINE INTERPRETATION / EXPLANATION ENGINE ]
+• Low Shannon Entropy suggests predictable, redundant, or largely constant behavior.
+• Positive Lyapunov proxy implies chaotic trajectory divergence (sensitivity to initial conditions).
+• High Recurrence Rate reflects deeply repeating structural motifs and cyclic regimes.
+• Significant Anomaly Presence (11.1% of timeline contains statistical outliers).
+
+[ 1. TIME DOMAIN STATISTICS ]
+  mean                  : 0.05936528183569919
+  std                   : 0.17849736332150865
+  min                   : 0.0
+  max                   : 1.029180331284204
+  median                : 0.006742985183047829
+  variance              : 0.03186130871273066
+  rms                   : 0.18811046063460335
+  energy                : 2.547759268811711
+  peak_to_peak          : 1.029180331284204
+  skewness              : 4.127905723862745
+  kurtosis              : 16.859291139092495
+  mad                   : 0.006742985183047829
+  zero_crossings        : 10
+  mobility              : 0.5704690830565011
+
+[ 2. FREQUENCY DOMAIN ]
+  peak_freq_hz          : 0.0
+  spectral_centroid_hz  : 0.011054730611946494
+  spectral_bandwidth_hz : 0.01074179893519748
+  spectral_entropy      : 3.774252180517751
+  psd_mean_power        : 1.502241900536508
+
+[ 3. ENTROPY & INFORMATION COMPLEXITY ]
+  shannon_entropy       : 0.6014526142527428
+  permutation_entropy_norm: 0.8918077428697332
+  sample_entropy        : 0.2163572916298507
+
+[ 4. CHAOS & NONLINEAR DYNAMICS ]
+  higuchi_fractal_dimension: 1.576904538460748
+  largest_lyapunov_exponent_proxy: 1.727732770953101
+
+[ 5. STRUCTURE & RECURRENCE ]
+  autocorrelation_first_peak: -0.025433544647920733
+  recurrence_rate       : 0.841820987654321
+  trend_linear_slope    : -0.0003108128113795909
+  is_stationary_proxy   : True
+
+[ 6. SPATIAL CLUSTERING (KMeans) ]
+  clusters              : 3
+  centers               : [0.019129853745590786, 0.9525406280040648, 0.5341944907310182]
+  inertia               : 0.13747977626592772
+
+[ 7. ANOMALY DETECTION (Isolation Forest + Z) ]
+  anomaly_fraction      : 0.1111111111111111
+  zscore_count          : 3
+  isolation_forest_count: 8
+  outlier_strength_score: 0.7014061472039834
+
+[ 8. CROSS-REFERENCE COMPARISON ]
+  compared_length       : 72
+  pearson_correlation   : -0.10842441563487083
+  cosine_similarity     : -0.07416398916418507
+  dtw_distance          : 4.570755559049851
+
+================================================================================
+                              END OF TRANSMISSION                               
+================================================================================
